@@ -1,6 +1,4 @@
-### Salut, je suis Olivier 👋
-
-Électricien de métier, je construis **Abalassembly** sur mon temps libre — un jeu de stratégie Abalone complet, dans un seul fichier HTML, sans dépendance, sans serveur.
+### Salut,👋, je construis **Abalassembly** sur mon temps libre — un jeu de stratégie Abalone complet, dans un seul fichier HTML, sans dépendance, sans serveur.
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/ocj94/Abalassembly/main/og-image.png" width="700" alt="Abalassembly">
